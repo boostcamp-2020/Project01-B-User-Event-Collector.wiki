@@ -44,7 +44,7 @@
 ---------------------------------------
 
 ### Ground Rule
- [📐 Common]()
+ [📐 Common](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Team-Ground-Rule)
 
  [🐱 Github](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/%F0%9F%90%B1-Github-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
 
