@@ -1,5 +1,3 @@
-# iOS Ground Rule
-
 ### struct, class, extension
 - 첫 시작부분에 한줄씩 줄바꿈한다.
 ```swift
