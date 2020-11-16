@@ -1,3 +1,5 @@
+> 최종 수정 시간 : 201116 17:27PM
+
 ## Github 기본 사용 가이드 
 - `Github project`로 프로젝트 일정관리
 - `Github issue`로 기능목록관리
