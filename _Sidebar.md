@@ -53,7 +53,7 @@
 
  [🕸 Web]()
 
- [🍎 iOS]()
+ [🍎 iOS](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/iOS-Ground-Rule)
 
 ---------------------------------------
 
