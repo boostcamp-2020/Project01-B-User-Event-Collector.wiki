@@ -14,7 +14,7 @@
 </details>
 <details>
     <summary>🧑🏻‍💻 회의록</summary>
-
+- [Week1]()
 </details>
 <details>
     <summary>🤔 회고록</summary>
