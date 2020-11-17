@@ -10,7 +10,7 @@
 ### Progress
 <details>
     <summary> 🗣 Daily Scrum </summary>
-- [Week 1](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Week-1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [Week 1](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Daily-Scrum-Week-1)
 
 </details>
 <details>
