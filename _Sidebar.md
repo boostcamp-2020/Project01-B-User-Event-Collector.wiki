@@ -11,14 +11,14 @@
 <details>
     <summary> 🗣 Daily Scrum </summary>
 
-- [11월 16일](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/2020%EB%85%84-11%EC%9B%94-16%EC%9D%BC(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [11월 18일](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/2020%EB%85%84-11%EC%9B%94-18%EC%9D%BC-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [11월 19일](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/2020%EB%85%84-11%EC%9B%94-19%EC%9D%BC(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [Week1](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Daily-Scrum-Week-1)
 </details>
 <details>
     <summary>🧑🏻‍💻 회의록</summary>
 
-- [Week 1](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Week-1-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [11월 16일](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/2020%EB%85%84-11%EC%9B%94-16%EC%9D%BC(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [11월 18일](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/2020%EB%85%84-11%EC%9B%94-18%EC%9D%BC-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [11월 19일](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/2020%EB%85%84-11%EC%9B%94-19%EC%9D%BC(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 </details>
 <details>
     <summary>🤔 회고록</summary>
