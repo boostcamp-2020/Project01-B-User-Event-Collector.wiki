@@ -47,6 +47,22 @@
 
 ## 11월 19일 목요일 스크럼
 
+## 공유할 내용
+- ncp sever 생성 후 mongodb 설치했습니다
+    - gui 프로그램 아시는거 있으신지 ..? dbeaver 커뮤니티 버전에서 mongodb가 빠진듯해요.. 또륵
+        - robo 3t 추천합니다 ! 
+    - ncp 서버 접속 : 
+        ```
+        ssh project@115.85.181.234
+         ```
+    - mongo db 접속
+        ```bash
+         mongo --port 27017 -u "계정아이디" -p "패스워드" --authenticationDatabase "데이터베이스"
+        ```
+
+- 어제 DB 설계 끄적인거
+- ![](https://imgur.com/xKpllGx.png)
+
 ### 어제 한 일
 #### 공통
 - 킥오프
