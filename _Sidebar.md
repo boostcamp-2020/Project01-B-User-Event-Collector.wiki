@@ -51,10 +51,8 @@
  [📐 Common](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Team-Ground-Rule)
 
  [🐱 Github](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/%F0%9F%90%B1-Github-%EC%82%AC%EC%9A%A9-%EA%B7%9C%EC%B9%99)
-  
- [💻 코딩컨벤션](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/%F0%9F%92%BB-%EC%BD%94%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98)
 
- [🕸 Web]()
+ [🕸 Web](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/%F0%9F%92%BB-%EC%BD%94%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98)
 
  [🍎 iOS](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/iOS-Ground-Rule)
 
