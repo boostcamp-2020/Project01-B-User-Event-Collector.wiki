@@ -1,6 +1,8 @@
 # [Home](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki)
 ### Product Backlog
 
+<img src="https://user-images.githubusercontent.com/34840140/99547830-5a183c80-29fb-11eb-8e43-2801eb2a013a.png"/>
+
  [🕸 Web](https://docs.google.com/spreadsheets/d/1F5778afCy1NQ2k_w2ptoQKcUd2N8GLXiaUnMtA-8r-E/edit#gid=1386834576) 
 
  [🍎 iOS](https://docs.google.com/spreadsheets/d/1YikDKNPg306GduSiE8R5pG0no2bMmkgMyP4mHs4o4PM/edit#gid=1386834576)
