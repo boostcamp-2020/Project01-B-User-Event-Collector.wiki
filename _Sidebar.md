@@ -12,6 +12,8 @@
     <summary> 🗣 Daily Scrum </summary>
 
 - [Week1](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Daily-Scrum-Week-1)
+- [Week2](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Daily-Scrum-Week-2)
+
 </details>
 <details>
     <summary>🧑🏻‍💻 회의록</summary>
