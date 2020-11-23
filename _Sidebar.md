@@ -35,9 +35,8 @@
 
 <details>
     <summary>🔓 기획서 </summary>
-
- [🕸 Web]() 
- [🍎 iOS](https://drive.google.com/file/d/1u2LRY7RQzc5-guDLw6mWHcnauEnoA_XR/view?usp=sharing)
+- [🕸 Web]() 
+- [🍎 iOS](https://drive.google.com/file/d/1u2LRY7RQzc5-guDLw6mWHcnauEnoA_XR/view?usp=sharing)
 </details>
 
 ---------------------------------------
