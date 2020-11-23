@@ -15,6 +15,7 @@
 - [Week2](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Daily-Scrum-Week-2)
 
 </details>
+
 <details>
     <summary>🧑🏻‍💻 회의록</summary>
 
@@ -30,6 +31,12 @@
 <details>
     <summary>🤼 피어세션</summary>
 
+</details>
+
+<details>
+    <summary> 🔓 기획서 </summary>
+ [🕸 Web]() 
+ [🍎 iOS](https://drive.google.com/file/d/1u2LRY7RQzc5-guDLw6mWHcnauEnoA_XR/view?usp=sharing)
 </details>
 
 ---------------------------------------
