@@ -32,6 +32,7 @@
 <details>
     <summary>🤼 피어세션</summary>
 
+- [2주차 피어 세션: 01. 이벤트 수집기 A & B & C 🌿]
 </details>
 
 <details>
