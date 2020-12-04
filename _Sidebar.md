@@ -39,7 +39,7 @@
 <details>
     <summary>🔓 기획서 </summary>
 
-- [🕸 Web]() 
+- [🕸 Web](https://drive.google.com/file/d/1xXasDSporHVQhAildw9zUZl7rw75_4r-/view?usp=sharing) 
 - [📖 DB](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/DB-%EC%84%A4%EA%B3%84) 
 - [🍎 iOS](https://drive.google.com/file/d/1u2LRY7RQzc5-guDLw6mWHcnauEnoA_XR/view?usp=sharing)
 </details>
