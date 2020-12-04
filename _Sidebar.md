@@ -30,7 +30,7 @@
 
 - [Week1](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Sprint-1-%ED%9A%8C%EA%B3%A0)
 - [Week2](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Sprint2-회고)
-- [Week3](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Week3)
+- [Week3](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Sprint3-%ED%9A%8C%EA%B3%A0)
 </details>
 <details>
     <summary>🤼 피어세션</summary>
