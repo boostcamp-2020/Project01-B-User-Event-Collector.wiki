@@ -23,7 +23,7 @@
 - [11월 18일](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/2020%EB%85%84-11%EC%9B%94-18%EC%9D%BC-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [11월 19일](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/2020%EB%85%84-11%EC%9B%94-19%EC%9D%BC(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [11월 23일](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/2020%EB%85%84-11%EC%9B%94-23%EC%9D%BC-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [12월 02일]()
+- [12월 02일](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/12%EC%9B%94-02%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 </details>
 <details>
     <summary>🤔 회고록</summary>
