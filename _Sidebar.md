@@ -38,7 +38,7 @@
 
 - [2주차 피어 세션: 01. 이벤트 수집기 A & B & C 🌿](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/%5B2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98:-01.-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%88%98%EC%A7%91%EA%B8%B0-A-&-B-&-C-%F0%9F%8C%BF%5D)
 - [3주차 피어 세션: 01. 이벤트 수집기 A & B & C 🌿](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98:-01.-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%88%98%EC%A7%91%EA%B8%B0-A-&-B-&-C-%F0%9F%8C%BF%5D)
-- [4주차 피어 세션: 01. 이벤트 수집기 A & B & C 🌿]()
+- [4주차 피어 세션: 01. 이벤트 수집기 A & B & C 🌿](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/%5B4%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98:-01.-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%88%98%EC%A7%91%EA%B8%B0-A-&-B-&-C-Web-%F0%9F%8C%BF%5D)
 </details>
     <summary>🔓 기획서 </summary>
 
