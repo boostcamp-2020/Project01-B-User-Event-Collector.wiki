@@ -51,19 +51,12 @@
 
 ---------------------------------------
 
-### TroubleShooting
+### 기술공유
 <details>
-    <summary>🌄 Frontend</summary>
+    <summary>🕹 기술 공유</summary>
 
 </details>
-<details>
-    <summary>⚙️ Backend</summary>
 
-</details>
-<details>
-    <summary>🍎 iOS</summary>
-
-</details>
 
 ---------------------------------------
 
@@ -82,10 +75,5 @@
 <details>
     <summary>📄 API 문서</summary>
 
-- [API 문서]()
+- [API 문서](https://www.notion.so/API-c1594ed978e34dfaaca1f8195572cc54)
 </details>
-<details>
-    <summary>🕹 기술 공유</summary>
-
-</details>
-
