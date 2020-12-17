@@ -77,3 +77,5 @@
 
 - [API 문서](https://www.notion.so/API-c1594ed978e34dfaaca1f8195572cc54)
 </details>
+
+- [이벤트 구조](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84)
