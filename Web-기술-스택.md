@@ -1,0 +1,1 @@
+![stack_w](https://user-images.githubusercontent.com/48787170/102030870-a3d82500-3df7-11eb-8bc3-92a80b976b33.png)
