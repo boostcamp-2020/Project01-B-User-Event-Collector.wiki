@@ -12,5 +12,5 @@
 * Combine
 
 ### 사용한 외부 라이브러리
-* Kingfisher
+* KingfisherSwiftUI
 * Reachability
