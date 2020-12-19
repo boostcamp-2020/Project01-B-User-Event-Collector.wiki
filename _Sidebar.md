@@ -64,7 +64,7 @@
 ---------------------------------------
 
 ### miniVIBE WEB In-Depth
-[🕹 기술 스택]()
+[🕹 기술 스택](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Web-기술-스택)
 
 [⚙️ 설계 & 구현]()
 
