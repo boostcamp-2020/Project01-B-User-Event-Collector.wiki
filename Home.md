@@ -15,3 +15,12 @@
 👀VIBE는 당신이 무엇을 했는지 다 알고 있다🎓👻(배운귀신...) <br>
 미니 바이브 이벤트 수집기
 
+## miniVIBE In-Depth
+| iOS | IN-DEPTH | WEB | IN-DEPTH |
+| -------- | -------- | -------- | -------- |
+| 기능   | [바로가기](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector#minivibe---ios-기능-in-depth)     |  기능   |  [바로가기](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector#minivibe---web-기능-in-depth)    |
+| 기술 스택     | [바로가기](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/iOS-기술-스택)     | 기술 스택     | [바로가기](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Web-기술-스택)     |
+| 설계 & 구현    | [바로가기](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/iOS-설계-및-구현)     | 기술 특장점     | [바로가기](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Web-기술-특장점)     |
+| 기술 공유    | [바로가기]()     |  체험해보기   |  [바로가기](http://mini-vibe.kro.kr)    |
+
+
