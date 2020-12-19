@@ -57,7 +57,7 @@
 
 [⚙️ 설계 & 구현](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/iOS-설계-및-구현)
 
-[🔓 기술 공유]()
+[🔓 기술 공유](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/기술-공유)
 
 ---------------------------------------
 
