@@ -55,7 +55,7 @@
 ### miniVIBE iOS In-Depth
 [🕹 기술 스택](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/iOS-기술-스택)
 
-[⚙️ 설계 & 구현]()
+[⚙️ 설계 & 구현](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/iOS-설계-및-구현)
 
 [🔓 기술 공유]()
 
