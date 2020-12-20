@@ -1,6 +1,6 @@
 # Combine으로 네트워크 레이어 구현하기
 
-## 간단한 GET 요청을 위한 객체 만들기
+**단순 예시이므로 간단한 GET 요청만 처리할 수 있는 객체를 구현합니다.**
 
 ### 1. 네트워크 통신을 담당할 객체 구현
 
@@ -18,7 +18,7 @@
 
    URLSession.shared 외에 커스텀 URLSession을 사용해야 할 상황을 위해 생성 시점에 주입받도록 구현하고 기본값으로 .shared를 설정해줌
 
-   > tip: [언제 커스텀 URLSession을 사용하나요?]()
+   > tip: [언제 커스텀 URLSession을 사용하나요?](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Combine%EC%9C%BC%EB%A1%9C-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0#%EC%96%B8%EC%A0%9C-%EC%BB%A4%EC%8A%A4%ED%85%80-urlsession%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%82%98%EC%9A%94)
 
 ### 2. 네트워크 통신 중 발생하는 에러 구분을 위한 커스텀 에러타입 선언
 
