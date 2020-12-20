@@ -159,6 +159,8 @@ final class Example {
 
 - shared의 한계 때문에 직접 URLSession을 생성해야 할 땐 URLSession의 configuration을 지정해줘야 함
 
-  - [default](https://developer.apple.com/documentation/foundation/urlsessionconfiguration/1411560-default) - shared와 유사하게 동작하지만 커스터마이징이 가능, Delegate를 활용해 데이터를 점진적으로 가져올 수도 있음
-  - [ephemeral](https://developer.apple.com/documentation/foundation/urlsessionconfiguration/1410529-ephemeral)은 default와 유사하지만 캐시, 쿠키, 자격증명을 디스크에 기록하지 않음
-  - [background](https://developer.apple.com/documentation/foundation/urlsessionconfiguration/1407496-background)는 앱이 실행되지 않는 동안에도 백그라운드에서 다운로드나 업로드를 수행할 수 있음
+  | Configuration                    | 설명 |
+  | --------                  | -------- |
+  | [default](https://developer.apple.com/documentation/foundation/urlsessionconfiguration/1411560-default)                | shared와 유사하게 동작하지만 커스터마이징이 가능, Delegate를 활용해 데이터를 점진적으로 가져올 수도 있음   |
+  | [ephemeral](https://developer.apple.com/documentation/foundation/urlsessionconfiguration/1410529-ephemeral) | default와 유사하지만 캐시, 쿠키, 자격증명을 디스크에 기록하지 않음   |
+  | [background](https://developer.apple.com/documentation/foundation/urlsessionconfiguration/1407496-background)   | 앱이 실행되지 않는 동안에도 백그라운드에서 다운로드나 업로드를 수행할 수 있음     |
