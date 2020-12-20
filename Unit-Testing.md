@@ -5,7 +5,8 @@
 * 객체 간 의존관계가 높아지면 testing이 힘들어지므로 추상화가 필요함. 현재 프로젝트에서 의존관계를 살펴보면 **ViewModel - UseCase(+ EventLogger) - NetworkService** 이므로,
    * ViewModel을 test 하기 위해선 UseCase가 반드시 필요하고
    * UseCase를 test 하기 위해선 NetworkService가 반드시 필요함.
-   * 따라서 UseCase와 NetworkService를 추상화하여 Unit Test를 진행할 때는 **모의 객체를 만들어 주입**하는 방식으로 진행
+   * 따라서 UseCase와 NetworkService를 추상화하여 Unit Test를 진행할 때는 **모의 객체를 만들어 주입**하는 방식으로 테스트
+* 각각의 객체의 역할을 명확하게 나누고, 의존성을 가지는 객체를 프로토콜로 추상화하여 모의 객체를 통해 객체간 interaction에 대한 독립적인 테스트가 가능
 
 <img src = "https://user-images.githubusercontent.com/34840140/102697849-6c94c880-427c-11eb-89d8-bdec4f7cfb1d.png">
 
@@ -25,6 +26,7 @@ struct MockSuccessfulNetworkService: NetworkServiceType {
 ```
 
 * UseCase가 '좋아요' 요청을 네트워크를 통해 보내고 돌아온 응답이 예상 했던 응답과 일치하고 최종적으로 실패하지 않는 것이 보장되어야 함
+
 ```swift
 func test_like_track_success() {
    let expectations = XCTestExpectation(description: "track like success test")
@@ -50,7 +52,9 @@ func test_like_track_success() {
 ```
 
 ### TrackViewModel Testing
-* ViewModel은 UseCase에 의존성을 가지므로 TrackUseCase가 추상화된 TrackuseCaseType을 채택하여 원하는 그대로 방출해주는 MockTrackUseCase 구현
+* ViewModel은 UseCase와 EventLogger에 의존성을 가짐
+* TrackUseCase를 추상화한 프로토콜 TrackuseCaseType을 채택하여 의도한 결과를 방출해주는 MockTrackUseCase 구현
+
 ```swift
 struct MockTrackuseCase: TrackuseCaseType {
    let track: TrackInfo
@@ -62,25 +66,42 @@ struct MockTrackuseCase: TrackuseCaseType {
    }
 }
 ```
+* EventLogger를 추상화한 프로토콜 EventLoggerType을 채택하여 send메서드가 잘 호출되었는지 확인할 수 있는 MockEventLogger 구현
 
-* ViewModel의 State 값이 바뀔 수 있도록 View에서 일어날 이벤트를 넣어주어 값의 변화가 올바르게 되었는지 관찰
 ```swift
-func test_like_trac() {
+struct MockEventLogger: EventLoggerType {
+    
+    var handler: ((EventLogType) -> Void)?
+
+    func send<T>(_ event: T) where T: EventLogType {
+        handler?(event)
+    }
+}
+```
+
+* ViewModel의 State 값이 바뀔 수 있도록 View에서 일어날 이벤트를 넣어주어 값의 변화가 올바르게 되었는지 관찰하고, 이벤트 발생에 따라 EventLogger를 통해 이벤트를 잘 전송하는지도 테스트
+
+```swift
+func test_like_track() {
    let expectation = XCTestExpectation(description: "Like track test")
+   expectation.expectedFulfillmentCount = 2     // 이벤트가 제대로 전송되었는지, State가 정상적으로 변경되었는지 확인을 위해 expectedFulfillmentCount를 2로 설정
    defer { wait(for: [expectation], timeout: 5) }
 
    let usecase = MockTrackuseCase(track: track) // track.liked == false
-   let eventLogger = MockEventLogger { } // EventLogger도 모의로 생성했으며, 서버에게 보내질 이벤트가 맞게 불렸는지 확인해야함 (우선 생략)
+   let eventLogger = MockEventLogger { data in
+       XCTAssertEqual(data.event, "Like")       // Like 이벤트가 제대로 전송되었는지 확인
+       expectation.fulfill()
+   }
    let viewModel = TrackViewModel(track: track, usecase: usecase, eventLogger: eventLogger)
 
    viewModel.$state
       .sink { state in
-         if state.track.liked { // track.liked == true 로 바뀌어야 expectation fulfill
+         if state.track.liked {                 // track.liked == true 로 바뀌어야 expectation fulfill
             expectation.fulfill()
          }
       }
       .store(in: &cancellables)
 
-   viewModel.send(.like) // View에서 발생할 이벤트를 줌
+   viewModel.send(.like) // View에서 발생할 좋아요 이벤트 전달
 }
 ```
