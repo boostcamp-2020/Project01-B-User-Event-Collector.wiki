@@ -2,7 +2,7 @@
 
 ## 간단한 GET 요청을 위한 객체 만들기
 
-1. 네트워크 통신을 담당할 객체 구현
+### 1. 네트워크 통신을 담당할 객체 구현
 
    ```swift
    final class NetworkService {
@@ -20,7 +20,7 @@
 
    > tip: [언제 커스텀 URLSession을 사용하나요?](https://github.com/boostcamp-2020/Project01-B-User-Event-Collector/wiki/Combine%EC%9C%BC%EB%A1%9C-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%A0%88%EC%9D%B4%EC%96%B4-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0#%EC%96%B8%EC%A0%9C-%EC%BB%A4%EC%8A%A4%ED%85%80-urlsession%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%82%98%EC%9A%94)
 
-2. 네트워크 통신 중 발생하는 에러 구분을 위한 커스텀 에러타입 선언
+### 2. 네트워크 통신 중 발생하는 에러 구분을 위한 커스텀 에러타입 선언
 
    ```swift
    enum NetworkError: Error {
@@ -30,7 +30,7 @@
    }
    ```
 
-3. 네트워크 요청을 위한 메서드 만들기
+### 3. 네트워크 요청을 위한 메서드 만들기
 
    ```swift
    final class NetworkService {
@@ -45,7 +45,7 @@
 
    Output으로 Data, Failure로 NetworkError를 방출하는 Publisher를 반환함
 
-4. 인자로 받은 url 문자열을 URL 타입으로 변환
+### 4. 인자로 받은 url 문자열을 URL 타입으로 변환
 
    ```swift
    func request(url: String) -> AnyPublisher<Data, NetworkError> {
@@ -59,7 +59,7 @@
 
    메서드 반환값을 AnyPublisher로 맞춰주기 위해 [eraseToAnyPublisher()](https://developer.apple.com/documentation/combine/just/erasetoanypublisher()) 로 Fail Publisher의 타입을 추상화
 
-5. 변환한 url을 URLSession의 [dataTaskPublisher(for:)](https://developer.apple.com/documentation/foundation/urlsession/3329708-datataskpublisher)의 인자로 전달
+### 5. 변환한 url을 URLSession의 [dataTaskPublisher(for:)](https://developer.apple.com/documentation/foundation/urlsession/3329708-datataskpublisher)의 인자로 전달
 
    ```swift
    func request(url: String) -> AnyPublisher<Data, NetworkError> {
@@ -70,7 +70,7 @@
    }
    ```
 
-6. [tryMap](https://developer.apple.com/documentation/combine/publishers/merge/trymap(_:))을 활용해 dataTaskPublisher가 방출하는 Output (Data, URLResponse)에서 URLResponse의 StatueCode를 구분해 예외처리를 하고, Data만 반환
+### 6. [tryMap](https://developer.apple.com/documentation/combine/publishers/merge/trymap(_:))을 활용해 dataTaskPublisher가 방출하는 Output (Data, URLResponse)에서 URLResponse의 StatueCode를 구분해 예외처리를 하고, Data만 반환
 
    ```swift
    func request(url: String) -> AnyPublisher<Data, NetworkError> {
@@ -90,7 +90,7 @@
 
    URLResponse는 StatusCode로 예외처리를 하는 것 외엔 필요없기 때문에 Data만 반환해줌
 
-7. [mapError](https://developer.apple.com/documentation/combine/future/maperror(_:))를 활용해 구분할 수 없는 에러를 NetworkError로 매핑
+### 7. [mapError](https://developer.apple.com/documentation/combine/future/maperror(_:))를 활용해 구분할 수 없는 에러를 NetworkError로 매핑
 
    ```swift
    func request(url: String) -> AnyPublisher<Data, NetworkError> {
