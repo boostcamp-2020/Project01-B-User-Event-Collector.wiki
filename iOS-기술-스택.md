@@ -4,7 +4,7 @@
 
 * macOS Big Sur Version 11.0.1
 * Xcode Version 12.2
-* Swift Language Version 5
+* Swift Language Version 5.3
 
 ### 사용한 프레임워크
 * SwiftUI 2.0
