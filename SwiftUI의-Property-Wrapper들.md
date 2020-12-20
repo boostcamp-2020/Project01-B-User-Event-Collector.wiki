@@ -5,3 +5,35 @@
 * SwiftUI는 총 17개의 Property Wrapper들을 제공
 
 ### @AppStorage
+
+### @Binding
+
+### @Environment
+
+### @EnvironmentObject
+
+### @FetchRequest
+
+### @FocusedBinding
+
+### @FocusedValue
+
+### @GestureState
+
+### @Namespace
+
+### @NSApplicationDelegateAdaptor
+
+### @ObservedObject
+
+### @Published
+
+### @ScaleMetric
+
+### @SceneStorage
+
+### @State
+
+### @StateObject
+
+### @UIApplicationDelegateAdaptor
