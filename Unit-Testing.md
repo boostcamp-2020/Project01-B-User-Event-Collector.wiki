@@ -102,6 +102,6 @@ func test_like_track() {
       }
       .store(in: &cancellables)
 
-   viewModel.send(.like) // View에서 발생할 좋아요 이벤트 전달
+   viewModel.send(.like)                        // View에서 발생할 좋아요 이벤트 전달
 }
 ```
