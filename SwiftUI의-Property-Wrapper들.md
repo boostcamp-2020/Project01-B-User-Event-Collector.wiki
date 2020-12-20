@@ -103,9 +103,32 @@ struct PlayerMenu: View {
 * EnvironmentObject를 가지는 view가 생성의 책임을 지지 않고 SwiftUI의 Environment에 의해 제공
 * A, B, C, D view가 부모-자식 관계를 형성하고 있고 A에서 생성된 observable한 객체를 D가 필요로 할때 중간 B, C가 넘겨주지 않아도 됨
    * A가 생성해서 environment에 넣으면 hierarchy에 있는 B, C, D 모두 접근 가능
+* miniVIBE에서는 현재 재생과 관련된 class는 모든 뷰에서 접근 가능해야 하므로 App(최상단)에서 생성 후 environment에 넣음
+```swift
+class NowPlaying: ObservableObject {
+   ...
+}
+
+@main
+struct MiniVibeApp: App {
+   let nowPlaying = NowPlaying()
+   ...
+   var body: some Scene {
+      WindowGroup {
+         MainTab()
+            .environmentObject(nowPlaying)
+      }
+   }
+}
+```
 
 ### @ObservedObject
+* 현재 View 외부의 data를 관찰하고자 할 때 사용
+* 실수로 저장하고 있던 object를 메모리에서 해제시킬 경우가 생김
 
 ### @StateObject
+* View 내에서 reference type을 생성하고 무조건 메모리에 있어야 할 때 사용
 
 ### @Published
+* ObservableObject 내의 property 앞에 붙이면 해당 property의 값이 바뀌었음을 알리고 해당 값을 쓰는 view는 바뀐 값에 맞게 업데이트하게 해줌
+* miniVIBE에서는 View-ViewModel 바인딩을 @Published로 함
