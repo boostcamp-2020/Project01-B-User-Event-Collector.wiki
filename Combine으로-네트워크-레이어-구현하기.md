@@ -24,8 +24,8 @@
 
    ```swift
    enum NetworkError: Error {
-     case invalidURL											// 잘못된 URL
-     case unsuccessfulResponse						// HTTPStatusCode가 200번대가 아닐 때
+     case invalidURL			// 잘못된 URL
+     case unsuccessfulResponse		// HTTPStatusCode가 200번대가 아닐 때
      case unknownError(message: String)	// 알수없는 에러 발생
    }
    ```
